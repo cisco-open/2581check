@@ -1,6 +1,6 @@
 # 2581check IPC-2581 XML Schema Validator
 
-[![Release](https://img.shields.io/github/v/release/cisco-open/See2581?display_name=tag)](CHANGELOG.md)
+[![Release](https://img.shields.io/github/v/release/cisco-open/2581check?display_name=tag)](CHANGELOG.md)
 [![Contributor-Covenant](https://img.shields.io/badge/Contributor%20Covenant-2.1-fbab2c.svg)](CODE_OF_CONDUCT.md)
 [![Maintainer](https://img.shields.io/badge/Maintainer-IPC2581_Consortium-00bceb.svg)](https://www.ipc2581.com/Contact)
 
