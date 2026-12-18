@@ -1,9 +1,8 @@
 # 2581check IPC-2581 XML Schema Validator
 
-[![Release](https://img.shields.io/github/v/release/cisco-ospo/oss-template?display_name=tag)](CHANGELOG.md)
-[![Lint](https://github.com/cisco-ospo/oss-template/actions/workflows/lint.yml/badge.svg?branch=main)](https://github.com/marketplace/actions/super-linter)
+[![Release](https://img.shields.io/github/v/release/cisco-open/See2581?display_name=tag)](CHANGELOG.md)
 [![Contributor-Covenant](https://img.shields.io/badge/Contributor%20Covenant-2.1-fbab2c.svg)](CODE_OF_CONDUCT.md)
-[![Maintainer](https://img.shields.io/badge/Maintainer-Cisco-00bceb.svg)](https://opensource.cisco.com)
+[![Maintainer](https://img.shields.io/badge/Maintainer-IPC2581_Consortium-00bceb.svg)](https://www.ipc2581.com/Contact)
 
 
 ## About The Project
